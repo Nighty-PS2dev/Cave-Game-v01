@@ -1,0 +1,14 @@
+com/mojang/minecraft/character/Cube 32de4ae782fb770de93ff961478a0f2b
+com/mojang/minecraft/character/Polygon 8d77d6e4c435d10b8fb5d4c62f97c29e
+com/mojang/minecraft/character/Vec3 8c11d7e94a1757426b20e680cf879d30
+com/mojang/minecraft/character/Vertex 37fc4eca8eae7b3871ab7bfd3b9e7d0a
+com/mojang/minecraft/character/Zombie 0800beeb2b3fa7e0879c79831710e30a
+com/mojang/minecraft/character/ZombieModel 55e684b715083b74c6ba22747462ad8c
+com/mojang/minecraft/Entity 705c64019cce4f08248bb52226563f84
+com/mojang/minecraft/HitResult 749afbd8b674bcfeabfa7b0855d568d5
+com/mojang/minecraft/level/Chunk 63208400560117b32f6a3bc01632700e
+com/mojang/minecraft/level/Level 4079ed31176991beb4123393a75b8868
+com/mojang/minecraft/level/LevelListener 411f0c91c6e95bbd4cd4c23882624b80
+com/mojang/minecraft/level/Tesselator 3ad935264d20b4a2b2165a1e13628f3e
+com/mojang/minecraft/phys/AABB c6ca50d32366d436cd18b2722a03850d
+com/mojang/minecraft/Player ee87130ae8a869de3155e8536aac1ff1
